@@ -22,6 +22,10 @@ nav{display:flex;align-items:center}
 .dd.open ul{display:block}
 .dd ul a{display:block;margin:0;padding:8px 12px;border-radius:6px;color:var(--ink)}
 .dd ul a:hover{background:var(--bg)}
+.dd .sub>button{display:block;width:100%;text-align:left;background:none;border:0;padding:8px 12px;border-radius:6px;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+.dd .sub>button:hover{background:var(--bg)}
+.dd .sub ul{display:none;position:static;min-width:0;margin:0;padding:0 0 0 12px;background:none;border:0}
+.dd .sub.open ul{display:block}
 #theme{margin-left:20px;background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:4px 14px;font:inherit;font-size:14px;cursor:pointer}
 .hero{padding:72px 0 88px}
 .hero h1{font-size:clamp(40px,7vw,72px);font-weight:700;letter-spacing:-.02em}
